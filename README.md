@@ -96,6 +96,7 @@ Projects, hackathons, AI/ML, web development, and learning through hands-on work
 </table>
 <br>
 
+
 ## 🛠️ Tech Stack
 
 <table width="100%">
@@ -103,29 +104,29 @@ Projects, hackathons, AI/ML, web development, and learning through hands-on work
     <td width="33.3%" valign="top">
       <h4>💻 Languages</h4>
       <p>
-        <a href="https://python.org" target="_blank"><img src="https://skillicons.dev" height="42" alt="Python" /></a>
-        <a href="https://cppreference.com" target="_blank"><img src="https://skillicons.dev" height="42" alt="C" /></a>
-        <a href="https://isocpp.org" target="_blank"><img src="https://skillicons.dev" height="42" alt="C++" /></a>
-        <a href="https://mozilla.org" target="_blank"><img src="https://skillicons.dev" height="42" alt="JavaScript" /></a>
-        <a href="https://typescriptlang.org" target="_blank"><img src="https://skillicons.dev" height="42" alt="TypeScript" /></a>
+        <a href="https://python.org" target="_blank"><img src="https://skillicons.dev/icons?i=python" height="42" alt="Python" /></a>
+        <a href="https://cppreference.com" target="_blank"><img src="https://skillicons.dev/icons?i=c" height="42" alt="C" /></a>
+        <a href="https://isocpp.org" target="_blank"><img src="https://skillicons.dev/icons?i=cpp" height="42" alt="C++" /></a>
+        <a href="https://mozilla.org" target="_blank"><img src="https://skillicons.dev/icons?i=js" height="42" alt="JavaScript" /></a>
+        <a href="https://typescriptlang.org" target="_blank"><img src="https://skillicons.dev/icons?i=ts" height="42" alt="TypeScript" /></a>
       </p>
     </td>
     <td width="33.3%" valign="top">
       <h4>🌐 Frontend</h4>
       <p>
-        <a href="https://react.dev" target="_blank"><img src="https://skillicons.dev" height="42" alt="React" /></a>
-        <a href="https://mozilla.org" target="_blank"><img src="https://skillicons.dev" height="42" alt="HTML5" /></a>
-        <a href="https://mozilla.org" target="_blank"><img src="https://skillicons.dev" height="42" alt="CSS3" /></a>
-        <a href="https://tailwindcss.com" target="_blank"><img src="https://skillicons.dev" height="42" alt="Tailwind CSS" /></a>
-        <a href="https://vitejs.dev" target="_blank"><img src="https://skillicons.dev" height="42" alt="Vite" /></a>
+        <a href="https://react.dev" target="_blank"><img src="https://skillicons.dev/icons?i=react" height="42" alt="React" /></a>
+        <a href="https://mozilla.org" target="_blank"><img src="https://skillicons.dev/icons?i=html" height="42" alt="HTML5" /></a>
+        <a href="https://mozilla.org" target="_blank"><img src="https://skillicons.dev/icons?i=css" height="42" alt="CSS3" /></a>
+        <a href="https://tailwindcss.com" target="_blank"><img src="https://skillicons.dev/icons?i=tailwind" height="42" alt="Tailwind CSS" /></a>
+        <a href="https://vitejs.dev" target="_blank"><img src="https://skillicons.dev/icons?i=vite" height="42" alt="Vite" /></a>
       </p>
     </td>
     <td width="33.3%" valign="top">
       <h4>⚙️ Backend &amp; APIs</h4>
       <p>
-        <a href="https://tiangolo.com" target="_blank"><img src="https://skillicons.dev" height="42" alt="FastAPI" /></a>
-        <a href="https://python.org" target="_blank"><img src="https://skillicons.dev" height="42" alt="Python Backend" /></a>
-        <a href="https://restfulapi.net" target="_blank"><img src="https://shields.io" height="42" alt="REST APIs" /></a>
+        <a href="https://tiangolo.com" target="_blank"><img src="https://skillicons.dev/icons?i=fastapi" height="42" alt="FastAPI" /></a>
+        <a href="https://python.org" target="_blank"><img src="https://skillicons.dev/icons?i=python" height="42" alt="Python Backend" /></a>
+        <a href="https://restfulapi.net" target="_blank"><img src="https://shields.io/badge/REST_APIs-1E293B?style=for-the-badge&logo=fastapi&logoColor=009688" height="42" alt="REST APIs" /></a>
       </p>
     </td>
   </tr>
@@ -133,24 +134,24 @@ Projects, hackathons, AI/ML, web development, and learning through hands-on work
     <td width="33.3%" valign="top">
       <h4>🧠 AI / Machine Learning</h4>
       <p>
-        <a href="https://tensorflow.org" target="_blank"><img src="https://skillicons.dev" height="42" alt="TensorFlow" /></a>
-        <a href="https://pytorch.org" target="_blank"><img src="https://skillicons.dev" height="42" alt="PyTorch" /></a>
-        <a href="https://scikit-learn.org" target="_blank"><img src="https://skillicons.dev" height="42" alt="Scikit-Learn" /></a>
+        <a href="https://tensorflow.org" target="_blank"><img src="https://skillicons.dev/icons?i=tensorflow" height="42" alt="TensorFlow" /></a>
+        <a href="https://pytorch.org" target="_blank"><img src="https://skillicons.dev/icons?i=pytorch" height="42" alt="PyTorch" /></a>
+        <a href="https://scikit-learn.org" target="_blank"><img src="https://skillicons.dev/icons?i=sklearn" height="42" alt="Scikit-Learn" /></a>
       </p>
     </td>
     <td width="33.3%" valign="top">
       <h4>🗄️ Databases</h4>
       <p>
-        <a href="https://postgresql.org" target="_blank"><img src="https://skillicons.dev" height="42" alt="PostgreSQL" /></a>
-        <a href="https://mysql.com" target="_blank"><img src="https://skillicons.dev" height="42" alt="MySQL" /></a>
+        <a href="https://postgresql.org" target="_blank"><img src="https://skillicons.dev/icons?i=postgresql" height="42" alt="PostgreSQL" /></a>
+        <a href="https://mysql.com" target="_blank"><img src="https://skillicons.dev/icons?i=mysql" height="42" alt="MySQL" /></a>
       </p>
     </td>
     <td width="33.3%" valign="top">
       <h4>🔧 Tools &amp; Design</h4>
       <p>
-        <a href="https://git-scm.com" target="_blank"><img src="https://skillicons.dev" height="42" alt="Git" /></a>
-        <a href="https://github.com" target="_blank"><img src="https://skillicons.dev" height="42" alt="GitHub" /></a>
-        <a href="https://figma.com" target="_blank"><img src="https://skillicons.dev" height="42" alt="Figma" /></a>
+        <a href="https://git-scm.com" target="_blank"><img src="https://skillicons.dev/icons?i=git" height="42" alt="Git" /></a>
+        <a href="https://github.com" target="_blank"><img src="https://skillicons.dev/icons?i=github" height="42" alt="GitHub" /></a>
+        <a href="https://figma.com" target="_blank"><img src="https://skillicons.dev/icons?i=figma" height="42" alt="Figma" /></a>
       </p>
     </td>
   </tr>
