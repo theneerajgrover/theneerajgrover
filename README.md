@@ -155,12 +155,6 @@ Projects, hackathons, AI/ML, web development, and learning through hands-on work
   </tr>
 </table>
 
-### 🔧 Tools & Design
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,figma" />
-</p>
-<br>
-
 ## 🚀 Featured Projects
 
 <table>
