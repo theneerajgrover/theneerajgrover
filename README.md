@@ -50,7 +50,9 @@ I'm a B.Tech Robotics & Artificial Intelligence undergraduate focused on buildin
 I'm particularly interested in AI/ML, computer vision, intelligent systems, and software engineering. Most of my learning comes through building real projects, experimenting with new technologies, and solving problems that have practical use.
 
 > **"I learn best when I build something real."**
-
+ <div align="center">
+  <img src="./assets/status-bento.svg" alt="Status & Achievements Bento" width="100%" />
+</div>
 <br>
 <br>
 
