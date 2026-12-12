@@ -38,6 +38,10 @@
     <a href="https://instagram.com" target="_blank">
       <img src="https://skillicons.dev/icons?i=instagram" width="40" height="40" alt="Instagram" />
     </a>
+    &nbsp;&nbsp;&nbsp;
+    <a href="https://www.snapchat.com/add/theneerajgrover" target="_blank">
+      <img src="https://skillicons.dev/icons?i=snapchat" width="32" height="32" alt="Snapchat" />
+    </a>
   </p>
 </div>
 
