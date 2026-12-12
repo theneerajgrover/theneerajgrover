@@ -1,0 +1,83 @@
+<svg width="1000" height="320" viewBox="0 0 1000 320" fill="none" xmlns="http://www.w3.org">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#161B22"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+    <linearGradient id="purpleGlow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2E1065" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0.1"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1000" height="320" rx="16" fill="#0D1117"/>
+
+  <!-- Top Left Card (2 Columns Wide): Role + Social Logos + Quote -->
+  <rect x="10" y="10" width="650" height="145" rx="14" fill="url(#cardBg)" stroke="#7C3AED" stroke-width="1.5"/>
+  <rect x="10" y="10" width="650" height="145" rx="14" fill="url(#purpleGlow)"/>
+  
+  <text x="30" y="55" font-family="sans-serif" font-weight="800" font-size="24" fill="#FFFFFF">AI/ML &amp; Frontend</text>
+  <text x="30" y="83" font-family="sans-serif" font-weight="800" font-size="24" fill="#FFFFFF">Developer</text>
+  <text x="30" y="112" font-family="sans-serif" font-size="12" fill="#94A3B8">Engineering Intelligent Interfaces &amp; Systems</text>
+
+  <!-- Social Circles: LinkedIn, Instagram, Snapchat, NG -->
+  <g transform="translate(275, 58)">
+    <!-- LinkedIn -->
+    <circle cx="20" cy="20" r="18" fill="#0A66C2" stroke="#1E293B" stroke-width="2"/>
+    <text x="12" y="26" font-family="sans-serif" font-weight="800" font-size="15" fill="#FFFFFF">in</text>
+    <!-- Instagram -->
+    <circle cx="50" cy="20" r="18" fill="#E4405F" stroke="#1E293B" stroke-width="2"/>
+    <rect x="42" y="12" width="16" height="16" rx="4" stroke="#FFFFFF" stroke-width="1.8" fill="none"/>
+    <circle cx="50" cy="20" r="3.5" stroke="#FFFFFF" stroke-width="1.5" fill="none"/>
+    <!-- Snapchat -->
+    <circle cx="80" cy="20" r="18" fill="#FFFC00" stroke="#1E293B" stroke-width="2"/>
+    <path d="M80 11 C76 11 74 14 74 17 C74 19 73 20 71 21 C73 22 74 23 73 25 C76 26 78 25 80 25 C82 25 84 26 87 25 C86 23 87 22 89 21 C87 20 86 19 86 17 C86 14 84 11 80 11 Z" fill="#FFFFFF" stroke="#000000" stroke-width="1.2"/>
+    <!-- NG Custom Logo -->
+    <circle cx="110" cy="20" r="18" fill="#090D16" stroke="#A855F7" stroke-width="2"/>
+    <text x="99" y="25" font-family="sans-serif" font-weight="900" font-size="13" fill="#FFFFFF">NG</text>
+  </g>
+
+  <!-- Quote Box -->
+  <rect x="425" y="34" width="215" height="96" rx="10" fill="#1E1B4B" fill-opacity="0.5" stroke="#4C1D95" stroke-width="1"/>
+  <text x="440" y="64" font-family="sans-serif" font-style="italic" font-size="12.5" fill="#E2E8F0">Micro precision.</text>
+  <text x="440" y="84" font-family="sans-serif" font-style="italic" font-size="12.5" fill="#E2E8F0">Massive impact.</text>
+  <text x="440" y="104" font-family="sans-serif" font-style="italic" font-size="12.5" fill="#93C5FD">Unstoppable execution.</text>
+
+  <!-- Top Right Card: Education -->
+  <rect x="675" y="10" width="315" height="145" rx="14" fill="url(#cardBg)" stroke="#2563EB" stroke-width="1.5"/>
+  <rect x="712" y="58" width="240" height="48" rx="24" fill="#1D4ED8" fill-opacity="0.35" stroke="#3B82F6" stroke-width="1.5"/>
+  <text x="742" y="87" font-family="sans-serif" font-weight="700" font-size="15" fill="#FFFFFF">🎓 B.Tech CSE 2029 Batch</text>
+
+  <!-- Bottom Left Card: Currently Building -->
+  <rect x="10" y="168" width="316" height="142" rx="14" fill="url(#cardBg)" stroke="#0D9488" stroke-width="1.5"/>
+  <text x="28" y="200" font-family="sans-serif" font-weight="700" font-size="15" fill="#FFFFFF">🚀 Currently Building</text>
+  <rect x="28" y="214" width="275" height="26" rx="13" fill="#134E4A" stroke="#14B8A6" stroke-width="1"/>
+  <text x="40" y="231" font-family="sans-serif" font-size="11.5" fill="#CCFBF1">Autonomous AI Agents • Full-Stack Systems</text>
+  <text x="28" y="274" font-family="monospace" font-size="11.5" fill="#5EEAD4">Python • React • FastAPI • PyTorch</text>
+
+  <!-- Bottom Middle Card: Cypherverse Hackathon -->
+  <rect x="342" y="168" width="316" height="142" rx="14" fill="url(#cardBg)" stroke="#D97706" stroke-width="1.5"/>
+  <text x="362" y="200" font-family="sans-serif" font-weight="700" font-size="15" fill="#FFFFFF">🏆 Cypherverse Hackathon</text>
+  <rect x="392" y="222" width="216" height="38" rx="10" fill="#F59E0B">
+    <animate attributeName="opacity" values="0.9;1;0.9" dur="2.5s" repeatCount="indefinite"/>
+  </rect>
+  <text x="418" y="246" font-family="sans-serif" font-weight="800" font-size="15" fill="#0F172A">🏅 Top 7 / 145 Teams</text>
+  <text x="412" y="284" font-family="sans-serif" font-size="11" fill="#FCD34D">24-Hour National Hackathon</text>
+
+  <!-- Bottom Right Card: Chandigarh, Punjab -->
+  <rect x="674" y="168" width="316" height="142" rx="14" fill="url(#cardBg)" stroke="#10B981" stroke-width="1.5"/>
+  <circle cx="702" cy="195" r="5" fill="#10B981">
+    <animate attributeName="opacity" values="1;0.2;1" dur="1.5s" repeatCount="indefinite"/>
+  </circle>
+  <text x="715" y="200" font-family="sans-serif" font-weight="700" font-size="14.5" fill="#FFFFFF">Chandigarh, Punjab</text>
+  <text x="715" y="220" font-family="sans-serif" font-weight="600" font-size="13" fill="#34D399">• Open to Collab</text>
+  <rect x="692" y="236" width="195" height="54" rx="10" fill="#064E3B" stroke="#059669" stroke-width="1"/>
+  <text x="704" y="258" font-family="sans-serif" font-size="11" fill="#A7F3D0">Open for exciting projects &amp;</text>
+  <text x="704" y="275" font-family="sans-serif" font-size="11" fill="#A7F3D0">hackathons</text>
+  
+  <!-- Mini Map Pin Icon -->
+  <rect x="900" y="210" width="72" height="80" rx="12" fill="#1E293B" stroke="#334155"/>
+  <path d="M900 245 L972 265 M935 210 L925 290" stroke="#334155" stroke-width="4"/>
+  <circle cx="936" cy="242" r="10" fill="#EF4444"/>
+  <circle cx="936" cy="242" r="4" fill="#FFFFFF"/>
+</svg>
