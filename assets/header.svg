@@ -83,7 +83,7 @@
   <!-- Pills -->
   <g transform="translate(50, 365)">
     <rect width="135" height="32" rx="16" fill="#161B22" stroke="#30363D"/>
-    <text x="18" y="20" font-family="sans-serif" font-size="12" fill="#C9D1D9" font-weight="500">Punjab, India</text>
+    <text x="18" y="20" font-family="sans-serif" font-size="12" fill="#C9D1D9" font-weight="500">Chandigarh, India</text>
   </g>
 
   <g transform="translate(198, 365)">
