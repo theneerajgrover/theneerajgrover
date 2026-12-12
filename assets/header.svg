@@ -86,7 +86,7 @@
     <text x="18" y="20" font-family="sans-serif" font-size="12" fill="#C9D1D9" font-weight="500">Chandigarh, India</text>
   </g>
 
-  <g transform="translate(198, 365)">
+  <g align = "center" transform="translate(198, 365)">
     <rect width="195" height="32" rx="16" fill="#161B22" stroke="#30363D"/>
     <circle cx="18" cy="16" r="4.5" fill="#3FB950"/>
     <text x="30" y="20" font-family="sans-serif" font-size="12" fill="#C9D1D9" font-weight="500">Open for Collaborations</text>
