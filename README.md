@@ -10,8 +10,6 @@
 
 <div align="center">
 
-## 👋 Hi, I'm Neeraj Grover
-
 ### AI/ML • Full-Stack Development • Software Development
 
 </div>
