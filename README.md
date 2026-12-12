@@ -78,7 +78,6 @@
 </table>
 
 <br>
-
 ## 🚀 Featured Projects
 
 <table>
@@ -92,7 +91,7 @@ AI-powered soil health assessment and crop recommendation platform.
 
 <p><strong>Tech:</strong> <code>React</code> • <code>FastAPI</code> • <code>TensorFlow</code> • <code>PostgreSQL</code></p>
 
-<a href="https://github.com/theneerajgrover">
+<a href="https://github.com">
   <img src="https://shields.io" />
 </a>
 
@@ -122,7 +121,7 @@ Smart symptom analysis platform focused on helping users understand symptoms thr
 
 <p><strong>Tech:</strong> <code>React</code> • <code>TypeScript</code> • <code>FastAPI</code> • <code>AI</code></p>
 
-<a href="https://github.com/theneerajgrover">
+<a href="https://github.com">
   <img src="https://shields.io" />
 </a>
 
@@ -135,14 +134,13 @@ AI-powered disaster coordination project developed during a 24-hour hackathon.
 - **Achievement:** Top 7 among 145 teams
 - **Focus:** Emergency coordination • AI agents • Resource management
 
-<a href="https://github.com/theneerajgrover">
+<a href="https://github.com">
   <img src="https://shields.io" />
 </a>
 
 </td>
 </tr>
 </table>
-
 <br>
 
 ## 📊 Telemetry & Developer Insights
