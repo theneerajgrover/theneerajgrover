@@ -24,26 +24,24 @@
 <div align="center">
   <p>
     <a href="https://linkedin.com" target="_blank">
-      <img src="https://simpleicons.org/linkedin/0077B5" width="32" height="32" alt="LinkedIn" />
+      <img src="https://skillicons.dev/icons?i=linkedin" width="40" height="40" alt="LinkedIn" />
     </a>
-    &nbsp;&nbsp;&nbsp;
+    &nbsp;&nbsp;
     <a href="mailto:theneerajgrover@gmail.com" target="_blank">
-      <img src="https://simpleicons.org/gmail/EA4335" width="32" height="32" alt="Email" />
+      <img src="https://skillicons.dev/icons?i=gmail" width="40" height="40" alt="Email" />
     </a>
-    &nbsp;&nbsp;&nbsp;
+    &nbsp;&nbsp;
     <a href="https://github.com" target="_blank">
-      <img src="https://simpleicons.org/github/white" width="32" height="32" alt="GitHub" />
+      <img src="https://skillicons.dev/icons?i=github" width="40" height="40" alt="GitHub" />
     </a>
-    &nbsp;&nbsp;&nbsp;
+    &nbsp;&nbsp;
     <a href="https://instagram.com" target="_blank">
-      <img src="https://simpleicons.org/instagram/E4405F" width="32" height="32" alt="Instagram" />
-    </a>
-    &nbsp;&nbsp;&nbsp;
-    <a href="https://www.snapchat.com/add/theneerajgrover" target="_blank">
-      <img src="https://simpleicons.org/snapchat/FFFC00" width="32" height="32" alt="Snapchat" />
+      <img src="https://skillicons.dev/icons?i=instagram" width="40" height="40" alt="Instagram" />
     </a>
   </p>
 </div>
+
+
 
 <br>
 
