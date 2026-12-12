@@ -51,7 +51,7 @@ I'm particularly interested in AI/ML, computer vision, intelligent systems, and 
 
 > **"I learn best when I build something real."**
  <div align="center">
-  <img src="./assets/status-bento.svg" width="100%" /></div>
+  <img src="./assets/status-bento.svg?v=1" width="100%" /></div>
 <br>
 <br>
 
