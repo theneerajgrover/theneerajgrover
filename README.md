@@ -1,4 +1,3 @@
-<img src="./assets/header.svg" width="100%" />
 
 <div align="center">
   <img src="./assets/header.svg" alt="Neeraj Grover Header" width="100%" />
