@@ -9,8 +9,8 @@
       <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#161B22" stop-opacity="0.9"/>
-      <stop offset="100%" stop-color="#0D1117" stop-opacity="0.95"/>
+      <stop offset="0%" stop-color="#161B22" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0.98"/>
     </linearGradient>
     <linearGradient id="accentText" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#FFFFFF"/>
@@ -18,147 +18,117 @@
     </linearGradient>
   </defs>
 
-  <style>
-    .bg { fill: #0D1117; }
-    .window { fill: url(#glass); stroke: #30363D; stroke-width: 1.5; }
-    .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 800; font-size: 46px; fill: url(#accentText); letter-spacing: 1px; }
-    .subtitle { font-family: monospace; font-size: 16px; fill: #58A6FF; }
-    .code-header { font-family: monospace; font-size: 11px; fill: #8B949E; }
-    .code { font-family: monospace; font-size: 12px; fill: #E6EDF3; }
-    .kw { fill: #FF7B72; }
-    .fn { fill: #D2A8FF; }
-    .str { fill: #A5D6FF; }
-    .num { fill: #79C0FF; }
-    .pill-text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 12px; fill: #C9D1D9; font-weight: 500; }
-    .cursor-label { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 11px; font-weight: 700; fill: #0D1117; }
-
-    .float-1 { animation: float1 6s ease-in-out infinite; }
-    .float-2 { animation: float2 7s ease-in-out infinite; }
-    .float-3 { animation: float3 5.5s ease-in-out infinite; }
-
-    @keyframes float1 { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-7px); } }
-    @keyframes float2 { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(8px); } }
-    @keyframes float3 { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-6px); } }
-
-    .blink { animation: blink 1s step-end infinite; }
-    @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
-
-    .btn-click { transform-origin: 485px 380px; animation: btnPress 6s ease-in-out infinite; }
-    @keyframes btnPress {
-      0%, 42%, 55%, 100% { transform: scale(1); }
-      47% { transform: scale(0.94); }
-    }
-
-    .cursor-alex { animation: moveAlex 9s ease-in-out infinite; }
-    @keyframes moveAlex {
-      0%, 100% { transform: translate(290px, 145px); }
-      35% { transform: translate(230px, 115px); }
-      70% { transform: translate(330px, 175px); }
-    }
-
-    .cursor-mira { animation: moveMira 8s ease-in-out infinite; }
-    @keyframes moveMira {
-      0%, 100% { transform: translate(860px, 130px); }
-      40% { transform: translate(780px, 95px); }
-      75% { transform: translate(890px, 165px); }
-    }
-
-    .cursor-dev { animation: moveDev 6s ease-in-out infinite; }
-    @keyframes moveDev {
-      0%, 100% { transform: translate(640px, 240px); }
-      45%, 52% { transform: translate(505px, 382px); }
-      80% { transform: translate(690px, 220px); }
-    }
-  </style>
-
-  <rect width="1000" height="440" rx="16" class="bg"/>
+  <rect width="1000" height="440" rx="16" fill="#0D1117"/>
   <rect width="1000" height="440" rx="16" fill="url(#bgGlow1)"/>
   <rect width="1000" height="440" rx="16" fill="url(#bgGlow2)"/>
   <rect x="0.75" y="0.75" width="998.5" height="438.5" rx="15.25" stroke="#30363D" stroke-width="1.5"/>
 
-  <g class="float-1">
-    <rect x="45" y="32" width="360" height="190" rx="12" class="window"/>
+  <!-- Window 1: main.py -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-7; 0,0" dur="6s" repeatCount="indefinite"/>
+    <rect x="45" y="32" width="360" height="190" rx="12" fill="url(#glass)" stroke="#30363D" stroke-width="1.5"/>
     <line x1="45" y1="62" x2="405" y2="62" stroke="#30363D" stroke-width="1"/>
     <circle cx="65" cy="47" r="4.5" fill="#FF5F56"/>
     <circle cx="80" cy="47" r="4.5" fill="#FFBD2E"/>
     <circle cx="95" cy="47" r="4.5" fill="#27C93F"/>
-    <text x="115" y="51" class="code-header">main.py</text>
+    <text x="115" y="51" font-family="monospace" font-size="11" fill="#8B949E">main.py</text>
 
-    <text x="65" y="88" class="code"><tspan class="kw">import</tspan> torch</text>
-    <text x="65" y="114" class="code"><tspan class="kw">def</tspan> <tspan class="fn">train_agent</tspan>(model, data):</text>
-    <text x="82" y="136" class="code">optimizer = torch.optim.AdamW()</text>
-    <text x="82" y="158" class="code">loss = <tspan class="fn">evaluate</tspan>(model, data)</text>
-    <text x="82" y="180" class="code"><tspan class="kw">return</tspan> <tspan class="str">"status: production_ready"</tspan><tspan class="blink" fill="#58A6FF"> |</tspan></text>
+    <text x="65" y="88" font-family="monospace" font-size="12" fill="#E6EDF3"><tspan fill="#FF7B72">import</tspan> torch</text>
+    <text x="65" y="114" font-family="monospace" font-size="12" fill="#E6EDF3"><tspan fill="#FF7B72">def</tspan> <tspan fill="#D2A8FF">train_agent</tspan>(model, data):</text>
+    <text x="82" y="136" font-family="monospace" font-size="12" fill="#E6EDF3">optimizer = torch.optim.AdamW()</text>
+    <text x="82" y="158" font-family="monospace" font-size="12" fill="#E6EDF3">loss = <tspan fill="#D2A8FF">evaluate</tspan>(model, data)</text>
+    <text x="82" y="180" font-family="monospace" font-size="12" fill="#E6EDF3"><tspan fill="#FF7B72">return</tspan> <tspan fill="#A5D6FF">"status: production_ready"</tspan></text>
+    <rect x="332" y="168" width="7" height="14" fill="#58A6FF">
+      <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+    </rect>
   </g>
 
-  <g class="float-2">
-    <rect x="685" y="30" width="270" height="145" rx="12" class="window"/>
+  <!-- Window 2: config.yaml -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,8; 0,0" dur="7s" repeatCount="indefinite"/>
+    <rect x="685" y="30" width="270" height="145" rx="12" fill="url(#glass)" stroke="#30363D" stroke-width="1.5"/>
     <line x1="685" y1="58" x2="955" y2="58" stroke="#30363D" stroke-width="1"/>
     <circle cx="705" cy="44" r="4.5" fill="#FF5F56"/>
     <circle cx="720" cy="44" r="4.5" fill="#FFBD2E"/>
     <circle cx="735" cy="44" r="4.5" fill="#27C93F"/>
-    <text x="755" y="48" class="code-header">config.yaml</text>
+    <text x="755" y="48" font-family="monospace" font-size="11" fill="#8B949E">config.yaml</text>
 
-    <text x="705" y="82" class="code">agent_model: <tspan class="str">llm-v4-vision</tspan></text>
-    <text x="705" y="104" class="code">learning_rate: <tspan class="num">1e-4</tspan></text>
-    <text x="705" y="126" class="code">epochs: <tspan class="num">100</tspan></text>
-    <text x="705" y="148" class="code">architecture: <tspan class="str">full-stack-ai</tspan></text>
+    <text x="705" y="82" font-family="monospace" font-size="12" fill="#E6EDF3">agent_model: <tspan fill="#A5D6FF">llm-v4-vision</tspan></text>
+    <text x="705" y="104" font-family="monospace" font-size="12" fill="#E6EDF3">learning_rate: <tspan fill="#79C0FF">1e-4</tspan></text>
+    <text x="705" y="126" font-family="monospace" font-size="12" fill="#E6EDF3">epochs: <tspan fill="#79C0FF">100</tspan></text>
+    <text x="705" y="148" font-family="monospace" font-size="12" fill="#E6EDF3">architecture: <tspan fill="#A5D6FF">full-stack-ai</tspan></text>
   </g>
 
-  <g class="float-3">
-    <rect x="485" y="140" width="350" height="105" rx="12" class="window"/>
+  <!-- Window 3: Terminal -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-6; 0,0" dur="5.5s" repeatCount="indefinite"/>
+    <rect x="485" y="140" width="350" height="105" rx="12" fill="url(#glass)" stroke="#30363D" stroke-width="1.5"/>
     <line x1="485" y1="168" x2="835" y2="168" stroke="#30363D" stroke-width="1"/>
     <circle cx="505" cy="154" r="4.5" fill="#FF5F56"/>
     <circle cx="520" cy="154" r="4.5" fill="#FFBD2E"/>
     <circle cx="535" cy="154" r="4.5" fill="#27C93F"/>
-    <text x="555" y="158" class="code-header">zsh - pipeline</text>
+    <text x="555" y="158" font-family="monospace" font-size="11" fill="#8B949E">zsh - pipeline</text>
 
-    <text x="505" y="194" class="code"><tspan fill="#3FB950">$</tspan> python run_pipeline.py</text>
-    <text x="505" y="218" class="code" fill="#8B949E">[Epoch 98/100] loss: <tspan fill="#79C0FF">0.0142</tspan> • acc: <tspan fill="#3FB950">99.1%</tspan></text>
+    <text x="505" y="194" font-family="monospace" font-size="12" fill="#E6EDF3"><tspan fill="#3FB950">$</tspan> python run_pipeline.py</text>
+    <text x="505" y="218" font-family="monospace" font-size="12" fill="#8B949E">[Epoch 98/100] loss: <tspan fill="#79C0FF">0.0142</tspan> | acc: <tspan fill="#3FB950">99.1%</tspan></text>
   </g>
 
-  <text x="50" y="305" class="title">NEERAJ GROVER</text>
-  <text x="52" y="338" class="subtitle">$ Building AI Agents and Full-Stack Systems<tspan class="blink"> █</tspan></text>
+  <!-- Hero Title & Subtitle -->
+  <text x="50" y="305" font-family="sans-serif" font-weight="800" font-size="46" fill="url(#accentText)" letter-spacing="1">NEERAJ GROVER</text>
+  <text x="52" y="338" font-family="monospace" font-size="16" fill="#58A6FF">$ Building AI Agents and Full-Stack Systems</text>
+  <rect x="468" y="324" width="9" height="17" fill="#58A6FF">
+    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+  </rect>
 
+  <!-- Pills -->
   <g transform="translate(50, 365)">
-    <rect width="125" height="32" rx="16" fill="#161B22" stroke="#30363D"/>
-    <text x="18" y="20" class="pill-text">📍 Punjab, India</text>
+    <rect width="135" height="32" rx="16" fill="#161B22" stroke="#30363D"/>
+    <text x="18" y="20" font-family="sans-serif" font-size="12" fill="#C9D1D9" font-weight="500">Punjab, India</text>
   </g>
 
-  <g transform="translate(188, 365)">
+  <g transform="translate(198, 365)">
     <rect width="195" height="32" rx="16" fill="#161B22" stroke="#30363D"/>
     <circle cx="18" cy="16" r="4.5" fill="#3FB950"/>
-    <text x="30" y="20" class="pill-text">Open for Collaborations</text>
+    <text x="30" y="20" font-family="sans-serif" font-size="12" fill="#C9D1D9" font-weight="500">Open for Collaborations</text>
   </g>
 
-  <g class="btn-click">
-    <rect x="396" y="365" width="165" height="32" rx="16" fill="#161B22" stroke="#30363D"/>
-    <text x="414" y="385" class="pill-text">⭐ Star this Profile</text>
+  <g>
+    <rect x="406" y="365" width="165" height="32" rx="16" fill="#161B22" stroke="#30363D">
+      <animate attributeName="stroke" values="#30363D;#30363D;#58A6FF;#30363D;#30363D" dur="6s" repeatCount="indefinite"/>
+    </rect>
+    <text x="424" y="385" font-family="sans-serif" font-size="12" fill="#C9D1D9" font-weight="500">Star this Profile</text>
   </g>
 
+  <!-- Mini Loss Curve Card -->
   <g transform="translate(715, 275)">
-    <rect width="240" height="125" rx="12" class="window"/>
-    <text x="16" y="26" class="code-header">Model Loss and Convergence</text>
+    <rect width="240" height="125" rx="12" fill="url(#glass)" stroke="#30363D" stroke-width="1.5"/>
+    <text x="16" y="26" font-family="monospace" font-size="11" fill="#8B949E">Model Loss and Convergence</text>
     <line x1="20" y1="102" x2="220" y2="102" stroke="#30363D" stroke-width="1"/>
     <line x1="20" y1="42" x2="20" y2="102" stroke="#30363D" stroke-width="1"/>
     <path d="M 22 48 Q 65 92, 215 98" stroke="#58A6FF" stroke-width="2.5" fill="none"/>
   </g>
 
-  <g class="cursor-alex">
+  <!-- Cursor 1: alex -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="290,145; 230,115; 330,175; 290,145" dur="9s" repeatCount="indefinite"/>
     <path d="M0 0 L0 18 L5 13 L11 19 L14 16 L8 10 L14 10 Z" fill="#A371F7" stroke="#0D1117" stroke-width="1.2"/>
     <rect x="12" y="14" width="44" height="20" rx="10" fill="#A371F7"/>
-    <text x="22" y="28" class="cursor-label">alex</text>
+    <text x="22" y="28" font-family="sans-serif" font-size="11" font-weight="700" fill="#0D1117">alex</text>
   </g>
 
-  <g class="cursor-mira">
+  <!-- Cursor 2: mira -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="860,130; 780,95; 890,165; 860,130" dur="8s" repeatCount="indefinite"/>
     <path d="M0 0 L0 18 L5 13 L11 19 L14 16 L8 10 L14 10 Z" fill="#F778BA" stroke="#0D1117" stroke-width="1.2"/>
     <rect x="12" y="14" width="46" height="20" rx="10" fill="#F778BA"/>
-    <text x="22" y="28" class="cursor-label">mira</text>
+    <text x="22" y="28" font-family="sans-serif" font-size="11" font-weight="700" fill="#0D1117">mira</text>
   </g>
 
-  <g class="cursor-dev">
+  <!-- Cursor 3: dev (Clicks Star button) -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="640,240; 510,382; 510,382; 690,220; 640,240" dur="6s" repeatCount="indefinite"/>
     <path d="M0 0 L0 18 L5 13 L11 19 L14 16 L8 10 L14 10 Z" fill="#3FB950" stroke="#0D1117" stroke-width="1.2"/>
     <rect x="12" y="14" width="42" height="20" rx="10" fill="#3FB950"/>
-    <text x="22" y="28" class="cursor-label">dev</text>
+    <text x="22" y="28" font-family="sans-serif" font-size="11" font-weight="700" fill="#0D1117">dev</text>
   </g>
 </svg>
