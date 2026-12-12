@@ -99,7 +99,7 @@ Projects, hackathons, AI/ML, web development, and learning through hands-on work
 
 ## 🛠️ Tech Stack
 
-<table width="100%">
+<table width="100%" align="center" >
   <tr>
     <td width="33.3%" valign="top">
       <h4>💻 Languages</h4>
