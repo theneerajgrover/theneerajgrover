@@ -23,23 +23,24 @@
 </p>
 <div align="center">
   <p>
-    <a href="https://linkedin.com/in/theneerajgrover" target="_blank">
-      <img src="https://skillicons.dev" width="40" height="40" alt="LinkedIn" />
+    <a href="https://linkedin.com" target="_blank">
+      <img src="https://skillicons.dev/icons?i=linkedin" width="40" height="40" alt="LinkedIn" />
     </a>
     &nbsp;&nbsp;
     <a href="mailto:theneerajgrover@gmail.com" target="_blank">
-      <img src="https://skillicons.dev" width="40" height="40" alt="Email" />
+      <img src="https://skillicons.dev[ADD_PATH_HERE]" width="40" height="40" alt="Email" />
     </a>
     &nbsp;&nbsp;
-    <a href="https://github.com/theneerajgrover" target="_blank">
-      <img src="https://skillicons.dev" width="40" height="40" alt="GitHub" />
+    <a href="https://github.com" target="_blank">
+      <img src="https://skillicons.dev[ADD_PATH_HERE]" width="40" height="40" alt="GitHub" />
     </a>
     &nbsp;&nbsp;
-    <a href="https://instagram.com/theneerajgrover" target="_blank">
-      <img src="https://skillicons.dev" width="40" height="40" alt="Instagram" />
+    <a href="https://instagram.com" target="_blank">
+      <img src="https://skillicons.dev[ADD_PATH_HERE]" width="40" height="40" alt="Instagram" />
     </a>
   </p>
 </div>
+
 
 
 <br>
