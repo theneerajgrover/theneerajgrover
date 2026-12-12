@@ -1,4 +1,3 @@
-
 <div align="center">
   <img src="./assets/header.svg" alt="Neeraj Grover Header" width="100%" />
 </div>
@@ -7,17 +6,17 @@
 
 <div align="center">
 
-<a href="https://linkedin.com/in/theneerajgrover">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<a href="https://linkedin.com">
+  <img src="https://shields.io" />
 </a>
 <a href="mailto:theneerajgrover@gmail.com">
-  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  <img src="https://shields.io" />
 </a>
-<a href="https://github.com/theneerajgrover">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<a href="https://github.com">
+  <img src="https://shields.io" />
 </a>
-<a href="https://instagram.com/theneerajgrover">
-  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+<a href="https://instagram.com">
+  <img src="https://shields.io" />
 </a>
 
 </div>
@@ -39,19 +38,19 @@
 <td width="33%" valign="top">
 
 #### 💻 Languages
-<img src="https://skillicons.dev/icons?i=python,c,cpp,javascript,typescript" />
+<img src="https://skillicons.dev" />
 
 </td>
 <td width="33%" valign="top">
 
 #### 🌐 Frontend
-<img src="https://skillicons.dev/icons?i=react,html,css,tailwind,vite" />
+<img src="https://skillicons.dev" />
 
 </td>
 <td width="33%" valign="top">
 
 #### ⚙️ Backend & APIs
-<img src="https://skillicons.dev/icons?i=fastapi" />
+<img src="https://skillicons.dev" />
 
 </td>
 </tr>
@@ -59,25 +58,26 @@
 <td width="33%" valign="top">
 
 #### 🧠 AI / Machine Learning
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn" />
+<img src="https://skillicons.dev" />
 
 </td>
 <td width="33%" valign="top">
 
 #### 🗄️ Databases
-<img src="https://skillicons.dev/icons?i=postgresql,mysql" />
+<img src="https://skillicons.dev" />
 
 </td>
 <td width="33%" valign="top">
 
 #### 🔧 Tools & Design
-<img src="https://skillicons.dev/icons?i=git,github,figma" />
+<img src="https://skillicons.dev" />
 
 </td>
 </tr>
 </table>
 
 <br>
+
 ## 🚀 Featured Projects
 
 <table>
@@ -141,6 +141,7 @@ AI-powered disaster coordination project developed during a 24-hour hackathon.
 </td>
 </tr>
 </table>
+
 <br>
 
 ## 📊 Telemetry & Developer Insights
@@ -153,17 +154,17 @@ AI-powered disaster coordination project developed during a 24-hour hackathon.
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=theneerajgrover&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=theneerajgrover&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="180" src="https://vercel.app" />
+<img height="180" src="https://vercel.app" />
 
 <br><br>
 
-<img src="https://streak-stats.demolab.com?user=theneerajgrover&theme=tokyonight&hide_border=true" />
+<img src="https://demolab.com" />
 
 </div>
 
 <br>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/theneerajgrover/theneerajgrover/gh-pages/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
+  <img src="https://githubusercontent.com" alt="GitHub Contribution Snake" />
 </div>
