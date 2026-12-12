@@ -28,15 +28,15 @@
     </a>
     &nbsp;&nbsp;
     <a href="mailto:theneerajgrover@gmail.com" target="_blank">
-      <img src="https://skillicons.dev[ADD_PATH_HERE]" width="40" height="40" alt="Email" />
+      <img src="https://skillicons.dev/icons?i=gmail" width="40" height="40" alt="Email" />
     </a>
     &nbsp;&nbsp;
     <a href="https://github.com" target="_blank">
-      <img src="https://skillicons.dev[ADD_PATH_HERE]" width="40" height="40" alt="GitHub" />
+      <img src="https://skillicons.dev/icons?i=github" width="40" height="40" alt="GitHub" />
     </a>
     &nbsp;&nbsp;
     <a href="https://instagram.com" target="_blank">
-      <img src="https://skillicons.dev[ADD_PATH_HERE]" width="40" height="40" alt="Instagram" />
+      <img src="https://skillicons.dev/icons?i=instagram" width="40" height="40" alt="Instagram" />
     </a>
   </p>
 </div>
